@@ -890,6 +890,7 @@ img {
 .badge-blue { background: linear-gradient(135deg, #3b82f6, #1d4ed8); color: #fff; }
 .badge-green { background: linear-gradient(135deg, #10b981, #047857); color: #fff; }
 .badge-purple { background: linear-gradient(135deg, #a855f7, #7e22ce); color: #fff; }
+.badge-orange { background: linear-gradient(135deg, #f97316, #c2410c); color: #fff; }
 
 .product-image {
     height: 280px;
